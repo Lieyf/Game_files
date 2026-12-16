@@ -1,0 +1,28 @@
+pdxmesh = {
+	name = "female_breast_wrap_mesh"
+	file = "female_breast_wrap.mesh"
+
+	meshsettings = {
+		name = "female_breast_wrapShape"
+		index = 0
+		texture_diffuse = "female_breast_wrap_diffuse.dds"
+		texture_normal = "female_breast_wrap_normal.dds"
+		#texture_specular = "female_breast_wrap_properties.dds"
+		shader = "portrait_attachment_pattern"
+		shader_file = "gfx/FX/jomini/portrait.shader"
+	}
+}
+
+entity = {
+	name = "female_breast_wrap_entity"
+	pdxmesh = "female_breast_wrap_mesh"
+	
+	game_data = {
+        portrait_entity_user_data = {
+			portrait_accessory = {
+				pattern_mask = "gfx/models/portraits/attachments/female_cloth/female_breast_wrap_masks.dds"	#Any 4-channel texture. Each channel will be used to mask a pattern from the variation object
+				variation = "north_german_monk_cistercian_01"	#A "variation" object in gfx/portraits/accessory_variations/
+            }
+        }
+	}
+}

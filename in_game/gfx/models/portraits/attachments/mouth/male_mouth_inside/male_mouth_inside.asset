@@ -1,0 +1,35 @@
+pdxmesh = {
+	name = "male_mouth_inside_mesh"
+	file = "male_mouth_inside.mesh"
+
+	blend_shape = { id = "disfigurement_01"		type = "male_mouth_inside_bs_disfigurement.mesh" }
+	blend_shape = { id = "disfigurement_02"		type = "male_mouth_inside_bs_disfigurement.mesh" }
+	blend_shape = { id = "disfigurement_03"		type = "male_mouth_inside_bs_disfigurement.mesh" }
+
+	meshsettings = {
+		name = "male_mouth_insideShape"
+		index = 0
+		texture_diffuse = "male_mouth_inside_diffuse.dds"
+		texture_normal = "male_mouth_inside_normal.dds"
+		texture_specular = "male_mouth_inside_properties.dds"
+		shader = "portrait_attachment"
+		shader_file = "gfx/FX/jomini/portrait.shader"
+	}
+}
+
+entity = {
+	name = "male_mouth_inside_entity"
+	pdxmesh = "male_mouth_inside_mesh"
+
+	attribute = { name = "bs_disfigurement_01"		blend_shape = "disfigurement_01" }
+	attribute = { name = "bs_disfigurement_02"		blend_shape = "disfigurement_02" }
+	attribute = { name = "bs_disfigurement_03"		blend_shape = "disfigurement_03" }
+
+	game_data = {
+		portrait_entity_user_data = {
+			color_mask_remap_interval = {
+				interval = {0.5 1.0}
+			}
+		}
+	}
+}
